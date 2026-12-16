@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>毛毛成长计划</title>
+<meta name="description" content="私人个人成长计划：倒计时、每日任务、学习计时与统计">
+<meta name="theme-color" content="#fdf6e9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="成长计划">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <main id="pages">
+    <section class="page active" id="page-today"></section>
+    <section class="page" id="page-calendar"></section>
+    <section class="page" id="page-study"></section>
+    <section class="page" id="page-pet"></section>
+    <section class="page" id="page-stats"></section>
+  </main>
+  <nav id="tabbar" aria-label="主导航"></nav>
+</div>
+
+<div id="sheet-backdrop" hidden>
+  <div id="sheet" role="dialog" aria-modal="true">
+    <div class="sheet-handle"></div>
+    <div id="sheet-content"></div>
+  </div>
+</div>
+<div id="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
