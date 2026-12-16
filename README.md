@@ -10,6 +10,7 @@
 - `manifest.webmanifest` PWA 安装清单
 - `sw.js` 离线缓存（更新版本时改其中的 CACHE 名字）
 - `icon-*.png`、`apple-touch-icon.png` 应用图标
+- `mascot.png` 吉祥物图片（奶油黄配色版）
 
 ## 部署（任选其一，都是免费 HTTPS）
 PWA 必须通过 HTTPS 打开才能安装到 iPhone 主屏幕。

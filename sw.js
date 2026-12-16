@@ -1,6 +1,6 @@
 /* 毛毛成长计划 service worker：离线缓存应用外壳。
    更新版本时改 CACHE 名字即可，旧缓存会自动清理。 */
-const CACHE = "growth-pwa-v1";
+const CACHE = "growth-pwa-v2";
 const ASSETS = [
   "./",
   "./index.html",
@@ -10,7 +10,8 @@ const ASSETS = [
   "./icon-192.png",
   "./icon-512.png",
   "./icon-maskable-512.png",
-  "./apple-touch-icon.png"
+  "./apple-touch-icon.png",
+  "./mascot.png"
 ];
 
 self.addEventListener("install", (event) => {

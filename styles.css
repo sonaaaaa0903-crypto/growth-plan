@@ -1,8 +1,8 @@
 :root{
-  --bg:#fdf6e9; --card:#fffdf7; --ink:#4a3b32; --muted:#9a8578;
-  --pink:#f6a8c1; --pink-deep:#e97ba4; --purple:#e6dcfb; --purple-ink:#5b4a86;
-  --yellow:#fbeecb; --yellow-ink:#7a5c1e; --blue:#bfe3f7; --green:#a8d640;
-  --teal:#26545e; --line:#ead9c8; --radius:22px;
+  --bg:#fef6d8; --card:#fffdf4; --ink:#6b4f3a; --muted:#b09478;
+  --pink:#f7b8c4; --pink-deep:#ee8fa8; --purple:#ffe3ea; --purple-ink:#96506b;
+  --yellow:#fff0bd; --yellow-ink:#8a6a1f; --blue:#ffe9a8; --green:#f0be4f;
+  --teal:#7a5230; --line:#f0dcb2; --radius:22px;
   --shadow:0 3px 0 rgba(190,155,120,.25);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -10,7 +10,7 @@ html,body{margin:0;padding:0}
 body{
   font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
   color:var(--ink); background:var(--bg);
-  background-image:linear-gradient(#f3e7d3 1px,transparent 1px),linear-gradient(90deg,#f3e7d3 1px,transparent 1px);
+  background-image:linear-gradient(#f7e7ba 1px,transparent 1px),linear-gradient(90deg,#f7e7ba 1px,transparent 1px);
   background-size:26px 26px;
 }
 #app{max-width:520px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column}
@@ -24,7 +24,7 @@ input,select,textarea{font:inherit;color:var(--ink)}
 /* ---------- 顶栏 ---------- */
 .topbar{display:flex;align-items:center;justify-content:space-between;margin:4px 2px 14px}
 .topbar .date{font-weight:700;font-size:17px;color:#7d6a5c;display:flex;gap:8px;align-items:center}
-.mode-pill{background:#e7f3d8;border:1.5px solid #cfe3b4;color:#5c7a3a;border-radius:999px;
+.mode-pill{background:#ffeec2;border:1.5px solid #f2d98c;color:#8a6a1f;border-radius:999px;
   padding:6px 12px;font-size:14px;font-weight:600}
 
 /* ---------- 卡片通用 ---------- */
@@ -37,7 +37,7 @@ input,select,textarea{font:inherit;color:var(--ink)}
 
 /* ---------- 倒计时主卡 ---------- */
 .countdown-card{position:relative;overflow:hidden;border:none;padding:20px 20px 0;
-  background:linear-gradient(180deg,#aedeF7 0%,#cdeffb 55%,#b7e39a 55.2%,#9ed97e 100%);
+  background:linear-gradient(180deg,#fff6d5 0%,#fdeec0 58%,#f9e29c 100%);
   min-height:190px;cursor:pointer}
 .countdown-card .cd-title{font-size:20px;font-weight:800;color:var(--teal)}
 .countdown-card .cd-days{font-size:64px;font-weight:900;color:var(--teal);line-height:1.05;letter-spacing:1px}
@@ -50,10 +50,10 @@ input,select,textarea{font:inherit;color:var(--ink)}
 .cd-bubble:after{content:"";position:absolute;left:38px;bottom:-9px;width:14px;height:14px;background:#fff;
   border-right:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(45deg)}
 .pixel-cloud{position:absolute;background:#fff;opacity:.9;border-radius:6px}
-.cd-edit-hint{position:absolute;left:20px;bottom:10px;font-size:12px;color:rgba(38,84,94,.65);font-weight:600}
+.cd-edit-hint{position:absolute;left:20px;bottom:10px;font-size:12px;color:rgba(122,82,48,.6);font-weight:600}
 
 /* ---------- 进度卡 ---------- */
-.progress-card{background:var(--purple);border-color:#d5c6f5;color:var(--purple-ink)}
+.progress-card{background:var(--purple);border-color:#f5c6d4;color:var(--purple-ink)}
 .progress-card h2{color:var(--purple-ink)}
 .progress-num{font-size:26px;font-weight:800}
 .progress-track{height:12px;background:#fff;border-radius:999px;overflow:hidden;margin:12px 0}
@@ -63,10 +63,10 @@ input,select,textarea{font:inherit;color:var(--ink)}
 .btn-start{background:var(--pink);border:2px solid #d97b9d;border-bottom-width:5px;border-radius:18px;
   padding:14px 18px;font-weight:800;font-size:17px;color:#6d2c46;white-space:nowrap}
 .btn-start:active{transform:translateY(2px);border-bottom-width:2px}
-.next-line{border-top:1.5px dashed #c9b8ef;margin-top:14px;padding-top:12px;font-size:16px}
+.next-line{border-top:1.5px dashed #f0b9c9;margin-top:14px;padding-top:12px;font-size:16px}
 
 /* ---------- 次要倒计时条 ---------- */
-.strip-card{background:var(--yellow);border-color:#ecd9a8;color:var(--yellow-ink);
+.strip-card{background:var(--yellow);border-color:#f2d98c;color:var(--yellow-ink);
   display:flex;align-items:center;gap:10px;padding:16px 18px;cursor:pointer;font-size:16px}
 .strip-card b{font-size:17px}
 .strip-days{margin-left:auto;font-size:22px;font-weight:900;white-space:nowrap}
@@ -80,7 +80,7 @@ input,select,textarea{font:inherit;color:var(--ink)}
 .task:last-child{border-bottom:none}
 .task .check{flex:none;width:28px;height:28px;border:2.5px solid #c9b3a3;border-radius:9px;margin-top:2px;
   display:grid;place-items:center;font-size:17px;color:#fff;background:#fff}
-.task.done .check{background:var(--green);border-color:#86b52e}
+.task.done .check{background:var(--green);border-color:#d9a53a}
 .task .times{flex:none;width:52px;text-align:left}
 .task .times .t1{font-weight:800;font-size:17px}
 .task .times .t2{color:var(--muted);font-size:14px}
@@ -101,7 +101,7 @@ input,select,textarea{font:inherit;color:var(--ink)}
 .tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 0 5px;
   border-radius:16px;color:#a08b7c;font-size:13px;font-weight:700}
 .tab .ico{font-size:22px;line-height:1}
-.tab.on{background:#fbdce8;color:#a03d63}
+.tab.on{background:#ffe9a8;color:#8a5a1e}
 
 /* ---------- 日历 ---------- */
 .cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
@@ -112,7 +112,7 @@ input,select,textarea{font:inherit;color:var(--ink)}
 .cal-day{position:relative;padding:9px 0 13px;border-radius:14px;font-size:16px;font-weight:600}
 .cal-day.other{color:#d8c6b8}
 .cal-day.today{outline:2px solid var(--pink-deep);outline-offset:-2px}
-.cal-day.sel{background:#fbdce8}
+.cal-day.sel{background:#ffe9a8}
 .cal-day .dots{position:absolute;left:0;right:0;bottom:4px;display:flex;justify-content:center;gap:3px}
 .cal-day .dot{width:6px;height:6px;border-radius:50%}
 .cal-day .alldone{position:absolute;top:2px;right:5px;font-size:10px;color:#7a9a3e}
@@ -137,8 +137,8 @@ input,select,textarea{font:inherit;color:var(--ink)}
 .pet-name{font-size:22px;font-weight:900;margin-top:2px}
 .pet-say{display:inline-block;background:#fff;border:2px solid var(--teal);color:var(--teal);
   border-radius:16px;padding:8px 14px;font-weight:700;margin-bottom:6px}
-.xp-track{height:14px;background:#f3e7d3;border-radius:999px;overflow:hidden;margin:10px 0 6px}
-.xp-fill{height:100%;background:linear-gradient(90deg,#b7e39a,var(--green));transition:width .4s}
+.xp-track{height:14px;background:#f7e7ba;border-radius:999px;overflow:hidden;margin:10px 0 6px}
+.xp-fill{height:100%;background:linear-gradient(90deg,#f9e29c,var(--green));transition:width .4s}
 .pet-actions{display:flex;gap:12px;justify-content:center;margin-top:16px}
 .pet-actions button{flex:1;max-width:150px}
 
@@ -156,7 +156,7 @@ input,select,textarea{font:inherit;color:var(--ink)}
 .bar-val{font-size:12px;color:var(--muted);font-weight:700}
 .bar-lab{font-size:13px;font-weight:700;color:#8a6d5c}
 .cat-row{display:flex;align-items:center;gap:10px;padding:9px 0;font-size:15px}
-.cat-bar{flex:1;height:10px;background:#f3e7d3;border-radius:999px;overflow:hidden}
+.cat-bar{flex:1;height:10px;background:#f7e7ba;border-radius:999px;overflow:hidden}
 .cat-bar i{display:block;height:100%;border-radius:999px}
 .menu-btn{display:flex;width:100%;align-items:center;gap:10px;padding:15px 2px;font-size:16px;font-weight:600;
   border-bottom:1.5px dashed var(--line);text-align:left}

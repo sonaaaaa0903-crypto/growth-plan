@@ -7,7 +7,7 @@ const CATEGORIES = [
   { name: "学习",   bg: "#fbeecb", ink: "#7a5c1e", dot: "#e5b83e" },
   { name: "考试",   bg: "#fbdce8", ink: "#a03d63", dot: "#e97ba4" },
   { name: "阅读",   bg: "#d9ecfb", ink: "#2c5f7c", dot: "#5aa7d6" },
-  { name: "运动",   bg: "#dcf2d2", ink: "#4a7a2e", dot: "#7cbf4e" },
+  { name: "运动",   bg: "#e2f2d8", ink: "#5c7a3a", dot: "#9cc46a" },
   { name: "生活",   bg: "#e6dcfb", ink: "#5b4a86", dot: "#9a7fe0" },
   { name: "其他",   bg: "#f3e7d3", ink: "#8a6d5c", dot: "#c9a583" }
 ];
@@ -87,20 +87,8 @@ const actualSecOn = (key) => state.sessions.filter((s) => s.date === key)
 
 /* ---------- 吉祥物 SVG ---------- */
 function mascotSVG(size = 128) {
-  return `<svg viewBox="0 0 200 200" width="${size}" height="${size}" aria-hidden="true">
-    <path d="M100 34 V18" stroke="#26545e" stroke-width="5" stroke-linecap="round"/>
-    <ellipse cx="82" cy="14" rx="17" ry="10" fill="#78c778" stroke="#26545e" stroke-width="4"/>
-    <ellipse cx="118" cy="14" rx="17" ry="10" fill="#78c778" stroke="#26545e" stroke-width="4"/>
-    <ellipse cx="66" cy="176" rx="20" ry="10" fill="#a8d640" stroke="#26545e" stroke-width="4"/>
-    <ellipse cx="134" cy="176" rx="20" ry="10" fill="#a8d640" stroke="#26545e" stroke-width="4"/>
-    <rect x="22" y="34" width="156" height="140" rx="68" fill="#a8d640" stroke="#26545e" stroke-width="5"/>
-    <ellipse cx="74" cy="94" rx="8" ry="11" fill="#26545e"/>
-    <ellipse cx="126" cy="94" rx="8" ry="11" fill="#26545e"/>
-    <rect x="80" y="108" width="40" height="34" rx="12" fill="#26545e"/>
-    <rect x="87" y="126" width="26" height="16" rx="7" fill="#f48fb1"/>
-    <ellipse cx="50" cy="120" rx="12" ry="8" fill="#facc5c"/>
-    <ellipse cx="150" cy="120" rx="12" ry="8" fill="#facc5c"/>
-  </svg>`;
+  return `<img src="mascot.png" alt="毛毛" width="${size}" height="${size}"
+    style="border-radius:26px;object-fit:cover;display:block">`;
 }
 
 /* ---------- 导航 ---------- */
